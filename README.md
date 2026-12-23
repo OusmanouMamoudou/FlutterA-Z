@@ -75,6 +75,47 @@ Ce projet nous permet de découvrir les bases de Flutter et de comprendre commen
 ✅ [Voir le code final](https://github.com/OusmanouMamoudou/FlutterA-Z/tree/master/projects/i_am_rich)
 
 ---
+## 💳 02 — TidjaratOus Card
+
+Notre deuxième projet Flutter : une carte de visite numérique inspirée de notre boutique TidjaratOus.
+
+Ce projet nous permet d'approfondir la création d'interfaces avec Flutter, de découvrir les widgets de mise en page et de comprendre comment organiser visuellement les éléments d'une application.
+
+### Ce que nous apprenons
+
+- `Scaffold`
+- `Container`
+- `Column`
+- `Row`
+- `MainAxisAlignment`
+- `CrossAxisAlignment`
+- `MainAxisSize`
+- `SizedBox`
+- `CircleAvatar`
+- `Text` et `TextStyle`
+- `Custom Fonts`
+- `Material Icons`
+- `Google Fonts Icons`
+- Les fichiers SVG
+- Les packages Flutter et `pub.dev`
+- Le package `flutter_svg`
+- `Divider`
+- `BoxDecoration`
+- `BoxShape.circle`
+- `Card`
+- `Padding`
+- `ListTile`
+- Les propriétés `leading`, `title`, `subtitle` et `trailing`
+- Utilisation du Flutter Inspector
+
+\<p align="center">   \<img src="ressources/screenshots/2.png" width="260" alt="TidjaratOus Card Flutter App"> \</p>
+
+### 📂 Code source
+
+✅ [Voir le code final](https://github.com/OusmanouMamoudou/FlutterA-Z/tree/master/projects/tidjaratous)
+
+
+---
 
 ## 🔜 Prochains projets
 
