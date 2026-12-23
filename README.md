@@ -108,7 +108,7 @@ Ce projet nous permet d'approfondir la création d'interfaces avec Flutter, de d
 - Les propriétés `leading`, `title`, `subtitle` et `trailing`
 - Utilisation du Flutter Inspector
 
-\<p align="center">   \<img src="ressources/screenshots/2.png" width="260" alt="TidjaratOus Card Flutter App"> \</p>
+\<p align="center">   <img src="ressources/screenshots/2.png" width="260" alt="TidjaratOus Card Flutter App"> \</p>
 
 ### 📂 Code source
 
