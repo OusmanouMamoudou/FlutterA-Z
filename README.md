@@ -107,8 +107,8 @@ Ce projet nous permet d'approfondir la création d'interfaces avec Flutter, de d
 - `ListTile`
 - Les propriétés `leading`, `title`, `subtitle` et `trailing`
 - Utilisation du Flutter Inspector
-
-\<p align="center">   <img src="ressources/screenshots/2.png" width="260" alt="TidjaratOus Card Flutter App"> \</p>
+<p align="center">
+   <img src="ressources/screenshots/2.png" width="260" alt="TidjaratOus Card Flutter App">  </p>
 
 ### 📂 Code source
 
@@ -130,6 +130,58 @@ Chaque projet aura son propre dossier avec :
 - son README ;
 - les ressources nécessaires pour suivre les vidéos.
 
+---
+
+## 03 — Saveurs du Cameroun
+
+Une petite application Flutter inspirée de la gastronomie camerounaise.
+
+Ce projet nous permet de découvrir la gestion de l'état (State Management) dans Flutter à travers une application interactive qui propose deux plats camerounais pour la journée.
+
+Le principe est simple : l'application affiche deux plats, un pour le matin et un pour le soir. À chaque interaction avec l'écran, les propositions changent aléatoirement.
+
+🎯 Objectif du projet
+
+Comprendre comment rendre une interface Flutter dynamique et comment actualiser son contenu en fonction des interactions de l'utilisateur.
+
+📚 Ce que nous allons apprendre
+
+Expanded — créer des layouts flexibles.
+
+Les actions et interactions utilisateur.
+
+GestureDetector — détecter les gestes.
+
+Les fonctions Dart.
+
+Les variables Dart.
+
+Les types de données.
+
+StatefulWidget et StatelessWidget.
+
+setState() — actualiser l'interface.
+
+Random — générer des nombres aléatoires.
+
+Afficher des images dynamiquement avec Image.asset.
+
+🍲 Fonctionnalités
+
+Afficher deux plats camerounais.
+
+Proposer un plat pour le matin et un autre pour le soir.
+
+Actualiser les deux propositions en touchant l'écran.
+
+Découvrir différentes spécialités culinaires du Cameroun.
+
+<p align="center">
+   <img src="ressources/screenshots/3.png" width="260" alt="TidjaratOus Card Flutter App">  </p>
+
+### 📂 Code source
+
+✅ [Voir le code final](https://github.com/OusmanouMamoudou/FlutterA-Z/tree/master/projects/saveur_du_cameroun)
 ---
 
 # 🧑‍💻 Comment utiliser ce dépôt ?
